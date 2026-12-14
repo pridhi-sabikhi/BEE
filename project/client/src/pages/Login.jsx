@@ -40,7 +40,7 @@ export default function Login() {
             <FileText className="w-6 h-6" />
           </div>
           <h1 className="text-2xl font-extrabold text-slate-900 tracking-tight">
-            Welcome to CollabDocs
+            Welcome to CollabSpace
           </h1>
           <p className="text-xs text-slate-500 mt-1">
             Sign in to continue to your documents and workspace

@@ -193,7 +193,7 @@ export default function Dashboard() {
             </div>
             <div>
               <h1 className="text-lg font-bold text-slate-900 tracking-tight leading-none">
-                CollabDocs
+                CollabSpace
               </h1>
               <span className="text-[11px] text-slate-400 font-medium">Smart AI Workspace</span>
             </div>
